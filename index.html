@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redirecting to QRCartoon.com...</title>
+    
+    <meta http-equiv="refresh" content="2;url=https://www.qrcartoon.com/">
+
+    <script type="text/javascript">
+        // The new base domain
+        const newDomain = "https://www.qrcartoon.com";
+
+        // Get the current path and query string (e.g., /generate?id=123)
+        const currentPath = window.location.pathname;
+        const currentSearch = window.location.search;
+
+        // Construct the new URL
+        const destination = newDomain + currentPath + currentSearch;
+
+        // Perform the redirect immediately
+        window.location.replace(destination);
+    </script>
+
+    <style>
+        body { font-family: sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; color: #333; }
+        .loader { text-align: center; }
+    </style>
+</head>
+<body>
+    <div class="loader">
+        <h1>Moving to our new home!</h1>
+        <p>Redirecting you to <strong>qrcartoon.com</strong>...</p>
+        <p>If you aren't redirected automatically, <a id="manual-link" href="https://www.qrcartoon.com/">click here</a>.</p>
+    </div>
+
+    <script>
+        // Update the manual link just in case
+        document.getElementById('manual-link').href = destination;
+    </script>
+</body>
+</html> 
